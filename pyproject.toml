@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "nutrition-tracker-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "Nutrition Tracker Ai tools for AI agents. Capabilities: log meal, get daily summary, check nutrient balance. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-nutrition-tracker-ai-mcp = "server:main"
-nutrition_tracker_ai_mcp = "server:main"
+nutrition-tracker-ai-mcp = "nutrition_tracker_ai_mcp.server:main"
+nutrition_tracker_ai_mcp = "nutrition_tracker_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["nutrition_tracker_ai_mcp"]
